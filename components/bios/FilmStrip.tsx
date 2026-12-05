@@ -6,8 +6,8 @@ type Photo = { src: string; alt: string };
 // Swap these for the photos you want in the strip
 const DEFAULT_PHOTOS: Photo[] = [
   { src: "/bios/KaitlynBio.jpg", alt: "Kaitlyn" },
-  { src: "/bios/GokceBio.jpg", alt: "Gokce" },
-  { src: "/bios/GokceBio2.jpg", alt: "Gokce again!" },
+  { src: "/bios/GokceBio.jpg", alt: "Gökçe" },
+  { src: "/bios/GokceBio2.jpg", alt: "Gökçe again!" },
   { src: "/bios/JamilaBio.jpg", alt: "Jamila" },
   { src: "/bios/GiorgosBio.jpg", alt: "Giorgos" },
   { src: "/bios/MeganBio.jpg", alt: "Megan" },
