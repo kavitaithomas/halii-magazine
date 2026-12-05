@@ -5,7 +5,13 @@ type Photo = { src: string; alt: string };
 
 // Swap these for the photos you want in the strip
 const DEFAULT_PHOTOS: Photo[] = [
-  { src: "/models/geneva1.webp", alt: "Geneva" },
+  { src: "/bios/KaitlynBio.jpg", alt: "Kaitlyn" },
+  { src: "/bios/GokceBio.jpg", alt: "Gokce" },
+  { src: "/bios/GokceBio2.jpg", alt: "Gokce again!" },
+  { src: "/bios/JamilaBio.jpg", alt: "Jamila" },
+  { src: "/bios/GiorgosBio.jpg", alt: "Giorgos" },
+  { src: "/bios/MeganBio.jpg", alt: "Megan" },
+  { src: "/bios/StefaniaBio.jpg", alt: "Stefania" },
 ];
 
 interface Props {
@@ -51,7 +57,7 @@ function Frame({
     >
       {/* top label */}
       <div className="px-[4%] pt-[2%] h-[1.6em] flex items-end leading-none">
-        35mm FILM
+        HALII EDIT
       </div>
 
       <Sprockets />
@@ -66,7 +72,7 @@ function Frame({
           alt={photo.alt}
           fill
           sizes="320px"
-          className="object-cover"
+          className="object-cover grayscale"
         />
       </div>
 
@@ -128,7 +134,7 @@ export default function Film({
         }
         @media (max-width: 768px) {
           .film-track {
-            animation-duration: calc(var(--dur) / 2);
+            animation-duration: calc(var(--dur) * 1.5);
           }
         }
         @media (prefers-reduced-motion: reduce) {
