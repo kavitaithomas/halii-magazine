@@ -158,6 +158,14 @@ const ISSUES: Issue[] = [
     pageCount: 32,
     description: "The Performance Issue",
   },
+  {
+    slug: "Dec-26",
+    title: "December 26",
+    issueNumber: 20,
+    coverImage: "/magazines/Dec-26/page-001.webp",
+    pageCount: 38,
+    description: "The Holiday",
+  },
 ];
 
 export async function getIssues(): Promise<Issue[]> {
